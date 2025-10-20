@@ -1,0 +1,1 @@
+{"version":3,"file":"imapSync.d.ts","sourceRoot":"","sources":["imapSync.ts"],"names":[],"mappings":"AAuBA,qBAAa,QAAQ;IACnB,OAAO,CAAC,WAAW,CAAc;IAE3B,SAAS;YAMD,cAAc;IA0B5B,OAAO,CAAC,SAAS;IAqBjB,OAAO,CAAC,SAAS;IAejB,OAAO,CAAC,WAAW;YA+CL,YAAY;CAgB3B;AAED,eAAO,MAAM,QAAQ,UAAiB,CAAC"}
